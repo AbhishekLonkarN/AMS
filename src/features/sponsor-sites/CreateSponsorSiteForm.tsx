@@ -14,7 +14,6 @@ const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export function CreateSponsorSiteForm({ onDone }: Props) {
   const formId = useId();
   const createSite = useSponsorSiteRegistry(s => s.createSite);
-  const sites = useSponsorSiteRegistry(s => s.sites);
   const [name, setName] = useState('');
   const [location, setLocation] = useState('');
   const [address, setAddress] = useState('');
