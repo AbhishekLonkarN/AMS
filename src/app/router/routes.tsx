@@ -122,7 +122,9 @@ const sponsorRoutes: RouteObject[] = [
     guardOnly(ROUTES.presetView, 'ecrfTemplate.view'),
     guardOnly(ROUTES.presetEdit, 'ecrfTemplate.edit'),
   ]),
-  { path: ROUTES.sponsorSites, element: <RequireUserType types={['sponsor']}><SponsorSitesPage /></RequireUserType> },
+  { path: ROUTES.sponsorSites, element: <RequireUserType types={['sponsor']}><SponsorSitesPage /></RequireUserType>, children: [
+    { path: ROUTES.sponsorSiteNew, element: null, handle: { isOverlay: true } },
+  ] },
   page(ROUTES.projects, 'project.view', <ProjectListPage />, [
     guardOnly(ROUTES.projectNew, 'project.new'),
     guardOnly(ROUTES.projectListEdit, 'project.edit'),

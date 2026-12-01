@@ -50,6 +50,7 @@ export const ROUTES = {
   presetView: '/preset-library/:presetId',
   presetEdit: '/preset-library/:presetId/edit',
   sponsorSites: '/sponsor/sites',
+  sponsorSiteNew: '/sponsor/sites/new',
   projects: '/projects',
   projectNew: '/projects/new',
   projectListEdit: '/projects/edit/:projectId',
